@@ -151,7 +151,6 @@ const directProxies = [
 ];
 // 图标 URL 公共前缀
 const iconBaseUrl = 'https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/';
-const serviceIconBaseUrl = 'https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/';
 
 // 规则集 URL 公共前缀
 const ruleSetBaseUrl = 'https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/';
@@ -941,6 +940,7 @@ const regionFilters = {
 const proxyGroupConfigs = [
   {
     name: '🚀 默认代理',
+    icon: `${iconBaseUrl}Proxy.svg`,
     type: 'select',
     proxies: defaultProxies,
   },
@@ -948,111 +948,125 @@ const proxyGroupConfigs = [
     type: 'select',
     proxies: googleVPNProxies,
     name: '🍀 GoogleVPN',
-    icon: `${serviceIconBaseUrl}shield-check.svg`,
+    icon: `${iconBaseUrl}Google.svg`,
   },
   {
     type: 'select',
     proxies: directGRProxies,
     name: '🆗 DirectGR',
-    icon: `${serviceIconBaseUrl}arrow-right.svg`,
+    icon: `${iconBaseUrl}China.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🟥 ProxyGR',
-    icon: `${serviceIconBaseUrl}route.svg`,
+    icon: `${iconBaseUrl}Bypass.svg`,
   },
   {
     type: 'select',
     proxies: directGRProxies,
     name: '💳 Wise',
-    icon: `${serviceIconBaseUrl}landmark.svg`,
+    icon: `${iconBaseUrl}Stack.svg`,
   },
   {
     type: 'select',
     proxies: directGRProxies,
     name: '🔐 Oracle',
-    icon: `${serviceIconBaseUrl}database.svg`,
+    icon: `${iconBaseUrl}Server.svg`,
   },
   {
     type: 'select',
     proxies: directGRProxies,
     name: '💳 PayPal',
+    icon: `${iconBaseUrl}PayPal.svg`,
   },
   {
     type: 'select',
     proxies: walletProxies,
     name: '📊 Wallet',
+    icon: `${iconBaseUrl}Bitcoin.svg`,
   },
   {
     type: 'select',
     proxies: chatGPTProxies,
     name: '🤖 ChatGPT',
+    icon: `${iconBaseUrl}OpenAI.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '📹 YouTube',
+    icon: `${iconBaseUrl}YouTube.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🍀 Google',
+    icon: `${iconBaseUrl}Google.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '👨🏿‍💻 GitHub',
+    icon: `${iconBaseUrl}GitHub.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '📲 Telegram',
+    icon: `${iconBaseUrl}Telegram.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🎵 TikTok',
+    icon: `${iconBaseUrl}TikTok.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🎥 NETFLIX',
+    icon: `${iconBaseUrl}Netflix.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🎮 Steam',
+    icon: `${iconBaseUrl}Steam.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🪟 Microsoft',
+    icon: `${iconBaseUrl}Microsoft.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🐬 OneDrive',
-    icon: `${serviceIconBaseUrl}cloud.svg`,
+    icon: `${iconBaseUrl}Server.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '🍎 Apple',
+    icon: `${iconBaseUrl}Apple.svg`,
   },
   {
     type: 'select',
     proxies: googleVPNProxies,
     name: '💬 Talkatone',
-    icon: `${serviceIconBaseUrl}phone.svg`,
+    icon: `${iconBaseUrl}Fcm.svg`,
   },
   {
     type: 'select',
     proxies: fallbackProxies,
     name: '🐟 漏网之鱼',
+    icon: `${iconBaseUrl}Stack.svg`,
   },
   {
     name: '🔯 美国故转',
+    icon: `${iconBaseUrl}America.svg`,
     type: 'fallback',
     hidden: true,
     lazy: false,
@@ -1061,6 +1075,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '🔯 香港故转',
+    icon: `${iconBaseUrl}HongKong.svg`,
     type: 'fallback',
     hidden: true,
     lazy: false,
@@ -1069,6 +1084,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '🔯 狮城故转',
+    icon: `${iconBaseUrl}Singapore.svg`,
     type: 'fallback',
     hidden: true,
     lazy: false,
@@ -1077,6 +1093,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '🔯 日本故转',
+    icon: `${iconBaseUrl}Japan.svg`,
     type: 'fallback',
     hidden: true,
     lazy: false,
@@ -1085,6 +1102,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '🔯 韩国故转',
+    icon: `${iconBaseUrl}Korea.svg`,
     type: 'fallback',
     hidden: true,
     lazy: false,
@@ -1093,6 +1111,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '🔯 台湾故转',
+    icon: `${iconBaseUrl}Taiwan.svg`,
     type: 'fallback',
     hidden: true,
     lazy: false,
@@ -1101,42 +1120,49 @@ const proxyGroupConfigs = [
   },
   {
     name: '🇺🇲 美国手动',
+    icon: `${iconBaseUrl}America.svg`,
     type: 'select',
     'include-all': true,
     ...regionFilters.美国,
   },
   {
     name: '🇭🇰 香港手动',
+    icon: `${iconBaseUrl}HongKong.svg`,
     type: 'select',
     'include-all': true,
     ...regionFilters.香港,
   },
   {
     name: '🇸🇬 狮城手动',
+    icon: `${iconBaseUrl}Singapore.svg`,
     type: 'select',
     'include-all': true,
     ...regionFilters.狮城,
   },
   {
     name: '🇯🇵 日本手动',
+    icon: `${iconBaseUrl}Japan.svg`,
     type: 'select',
     'include-all': true,
     ...regionFilters.日本,
   },
   {
     name: '🇰🇷 韩国手动',
+    icon: `${iconBaseUrl}Korea.svg`,
     type: 'select',
     'include-all': true,
     ...regionFilters.韩国,
   },
   {
     name: '🇹🇼 台湾手动',
+    icon: `${iconBaseUrl}Taiwan.svg`,
     type: 'select',
     'include-all': true,
     ...regionFilters.台湾,
   },
   {
     name: '♻️ 美国自动',
+    icon: `${iconBaseUrl}America.svg`,
     type: 'url-test',
     hidden: true,
     'include-all': true,
@@ -1146,6 +1172,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '♻️ 香港自动',
+    icon: `${iconBaseUrl}HongKong.svg`,
     type: 'url-test',
     hidden: true,
     'include-all': true,
@@ -1155,6 +1182,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '♻️ 狮城自动',
+    icon: `${iconBaseUrl}Singapore.svg`,
     type: 'url-test',
     hidden: true,
     'include-all': true,
@@ -1164,6 +1192,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '♻️ 日本自动',
+    icon: `${iconBaseUrl}Japan.svg`,
     type: 'url-test',
     hidden: true,
     'include-all': true,
@@ -1173,6 +1202,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '♻️ 韩国自动',
+    icon: `${iconBaseUrl}Korea.svg`,
     type: 'url-test',
     hidden: true,
     'include-all': true,
@@ -1182,6 +1212,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '♻️ 台湾自动',
+    icon: `${iconBaseUrl}Taiwan.svg`,
     type: 'url-test',
     hidden: true,
     'include-all': true,
@@ -1191,11 +1222,13 @@ const proxyGroupConfigs = [
   },
   {
     name: '🌏 VPNGate',
+    icon: `${iconBaseUrl}WorldMap.svg`,
     type: 'select',
     use: ['Airport_03'],
   },
   {
     name: '🔌 链式节点',
+    icon: `${iconBaseUrl}Bypass.svg`,
     type: 'fallback',
     hidden: true,
     use: ['Airport_01', 'Airport_02'],
@@ -1203,12 +1236,14 @@ const proxyGroupConfigs = [
   },
   {
     name: '📘 自建节点',
+    icon: `${iconBaseUrl}Server.svg`,
     type: 'select',
     'include-all': true,
     filter: '(?i)(自建|家宽|ARM|AMD|The_house|private|warp)',
   },
   {
     name: '♻️ 自动选择',
+    icon: `${iconBaseUrl}Auto.svg`,
     type: 'url-test',
     'include-all': true,
     tolerance: 100,
@@ -1217,6 +1252,7 @@ const proxyGroupConfigs = [
   },
   {
     name: '🌐 全部节点',
+    icon: `${iconBaseUrl}Global.svg`,
     type: 'select',
     'include-all': true,
     'exclude-filter': '(?i)(直连|链式代理)',
