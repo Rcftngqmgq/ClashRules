@@ -406,7 +406,13 @@ const urlTestBaseOption = {
 // 定义分流策略组配置
 const serviceConfigs = [
   {
+    name: '自动选择',
+    icon: `${iconBaseUrl}Auto.svg`,
+    isRegionGroup: true,
+  },
+  {
     name: 'GoogleVPN',
+    icon: `${iconBaseUrl}Google.svg`,
     baseOption: selectBaseOption,
     direct: true,
     providers: {
@@ -420,6 +426,7 @@ const serviceConfigs = [
   },
   {
     name: 'DirectGR',
+    icon: `${iconBaseUrl}China.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '直连',
@@ -448,6 +455,7 @@ const serviceConfigs = [
   },
   {
     name: 'ProxyGR',
+    icon: `${iconBaseUrl}Bypass.svg`,
     baseOption: selectBaseOption,
     direct: true,
     providers: {
@@ -469,6 +477,7 @@ const serviceConfigs = [
   },
   {
     name: 'Wise',
+    icon: `${iconBaseUrl}Stack.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '直连',
@@ -483,6 +492,7 @@ const serviceConfigs = [
   },
   {
     name: 'Talkatone',
+    icon: `${iconBaseUrl}Fcm.svg`,
     baseOption: selectBaseOption,
     direct: true,
     providers: {
@@ -502,6 +512,7 @@ const serviceConfigs = [
   },
   {
     name: 'Oracle',
+    icon: `${iconBaseUrl}Server.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '直连',
@@ -516,10 +527,10 @@ const serviceConfigs = [
   },
   {
     name: 'PayPal',
+    icon: `${iconBaseUrl}PayPal.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '直连',
-    icon: `${iconBaseUrl}PayPal.svg`,
     providers: {
       paypal_domain: {
         ...ruleProviderCommonDomain,
@@ -531,10 +542,10 @@ const serviceConfigs = [
   },
   {
     name: 'Wallet',
+    icon: `${iconBaseUrl}Bitcoin.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '韩国',
-    icon: `${iconBaseUrl}Bitcoin.svg`,
     providers: {
       bybit_domain: {
         ...ruleProviderCommonDomain,
@@ -566,10 +577,10 @@ const serviceConfigs = [
   },
   {
     name: 'ChatGPT',
+    icon: `${iconBaseUrl}OpenAI.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '美国',
-    icon: `${iconBaseUrl}OpenAI.svg`,
     providers: {
       ai: {
         ...ruleProviderCommonDomain,
@@ -581,9 +592,9 @@ const serviceConfigs = [
   },
   {
     name: 'YouTube',
+    icon: `${iconBaseUrl}YouTube.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}YouTube.svg`,
     providers: {
       youtube_domain: {
         ...ruleProviderCommonDomain,
@@ -595,9 +606,9 @@ const serviceConfigs = [
   },
   {
     name: 'Google',
+    icon: `${iconBaseUrl}Google.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}Google.svg`,
     providers: {
       googleplay_domain: {
         ...ruleProviderCommonDomain,
@@ -623,9 +634,9 @@ const serviceConfigs = [
   },
   {
     name: 'GitHub',
+    icon: `${iconBaseUrl}GitHub.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}GitHub.svg`,
     providers: {
       github_domain: {
         ...ruleProviderCommonDomain,
@@ -637,6 +648,7 @@ const serviceConfigs = [
   },
   {
     name: 'OneDrive',
+    icon: `${iconBaseUrl}Server.svg`,
     baseOption: selectBaseOption,
     direct: true,
     providers: {
@@ -650,9 +662,9 @@ const serviceConfigs = [
   },
   {
     name: 'Microsoft',
+    icon: `${iconBaseUrl}Microsoft.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}Microsoft.svg`,
     providers: {
       microsoft_domain: {
         ...ruleProviderCommonDomain,
@@ -664,9 +676,9 @@ const serviceConfigs = [
   },
   {
     name: 'Apple',
+    icon: `${iconBaseUrl}Apple.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}Apple.svg`,
     providers: {
       apple_domain: {
         ...ruleProviderCommonDomain,
@@ -684,9 +696,9 @@ const serviceConfigs = [
   },
   {
     name: 'Telegram',
+    icon: `${iconBaseUrl}Telegram.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}Telegram.svg`,
     providers: {
       telegram_domain: {
         ...ruleProviderCommonDomain,
@@ -704,10 +716,10 @@ const serviceConfigs = [
   },
   {
     name: 'TikTok',
+    icon: `${iconBaseUrl}TikTok.svg`,
     baseOption: selectBaseOption,
     direct: true,
     defaultSelected: '日本',
-    icon: `${iconBaseUrl}TikTok.svg`,
     providers: {
       tiktok_domain: {
         ...ruleProviderCommonDomain,
@@ -719,9 +731,9 @@ const serviceConfigs = [
   },
   {
     name: 'Netflix',
+    icon: `${iconBaseUrl}Netflix.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}Netflix.svg`,
     providers: {
       netflix_domain: {
         ...ruleProviderCommonDomain,
@@ -739,9 +751,9 @@ const serviceConfigs = [
   },
   {
     name: 'Steam',
+    icon: `${iconBaseUrl}Steam.svg`,
     baseOption: selectBaseOption,
     direct: true,
-    icon: `${iconBaseUrl}Steam.svg`,
     providers: {
       steam_domain: {
         ...ruleProviderCommonDomain,
@@ -751,21 +763,42 @@ const serviceConfigs = [
     },
     rules: ['RULE-SET,steam_domain,Steam'],
   },
+  {
+    name: '美国故转',
+    icon: `${iconBaseUrl}America.svg`,
+    isRegionGroup: true,
+  },
+  {
+    name: '香港故转',
+    icon: `${iconBaseUrl}HongKong.svg`,
+    isRegionGroup: true,
+  },
+  {
+    name: '狮城故转',
+    icon: `${iconBaseUrl}Singapore.svg`,
+    isRegionGroup: true,
+  },
+  {
+    name: '日本故转',
+    icon: `${iconBaseUrl}Japan.svg`,
+    isRegionGroup: true,
+  },
+  {
+    name: '韩国故转',
+    icon: `${iconBaseUrl}Korea.svg`,
+    isRegionGroup: true,
+  },
+  {
+    name: '台湾故转',
+    icon: `${iconBaseUrl}Taiwan.svg`,
+    isRegionGroup: true,
+  },
 ];
 /**
  * 适配 Bettbox 策略组开关
  * 声明哪些开关属于策略组：基础策略组 + 全部分流策略组。
  */
-Compatible_With_Bettbox.policyGroupOptions = [
-  '自动选择',
-  ...serviceConfigs.map(({ name }) => name),
-  '美国故转',
-  '香港故转',
-  '狮城故转',
-  '日本故转',
-  '韩国故转',
-  '台湾故转',
-];
+Compatible_With_Bettbox.policyGroupOptions = serviceConfigs.map((svc) => svc.name);
 
 // 订阅源留空时沿用输入配置中的同名 provider。
 const proxyProviderUrls = {
@@ -1612,7 +1645,7 @@ function buildFunctionalGroups(filteredProxies, customizeInfo) {
     icon: `${iconBaseUrl}Proxy.svg`,
   });
   for (const svc of serviceConfigs) {
-    if (!ruleOptionsEnable[svc.name]) continue;
+    if (svc.isRegionGroup || !ruleOptionsEnable[svc.name]) continue;
 
     (svc.priority ? priorityRules : functionalRules).push(...(svc.rules || []));
     functionalIpRules.push(...(svc.ipRules || []));
@@ -2690,26 +2723,4 @@ function main(config) {
   return newConfig;
 }
 
-/*
-MIT License
 
-Copyright (c) 2026 AIsouler
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-*/
